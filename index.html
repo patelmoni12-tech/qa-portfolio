@@ -4,141 +4,393 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Senior QA Engineer | Portfolio</title>
+<title>Monika Patel | Senior QA Engineer & QA Lead</title>
+<meta name="description" content="Monika Patel - Senior QA Engineer with 10 years of experience in Manual Testing, API Testing, Playwright Automation and Quality Assurance.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
+:root {
+  --bg: #080f1e;
+  --card: #111d31;
+  --blue: #38bdf8;
+  --purple: #818cf8;
+  --text: #edf4ff;
+  --muted: #a5b4cc;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+
 body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background: #f4f7fb;
-  color: #243247;
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
 }
-header {
-  background: #142b49;
-  color: white;
-  text-align: center;
-  padding: 65px 20px;
-}
-header h1 {font-size: 34px;}
-header p {line-height: 1.8;}
+
+a { text-decoration:none; color:inherit; }
+
 nav {
-  background: #203d60;
-  padding: 15px;
-  text-align: center;
+  position:sticky;
+  top:0;
+  z-index:100;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 8%;
+  background:rgba(8,15,30,.94);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid #23344d;
 }
-nav a {
-  color: white;
-  margin: 12px;
-  text-decoration: none;
+
+.logo { font-size:23px; font-weight:800; color:var(--blue); }
+.nav-links { display:flex; gap:25px; flex-wrap:wrap; }
+.nav-links a { color:var(--muted); font-size:13px; font-weight:600; }
+.nav-links a:hover { color:var(--blue); }
+
+.hero {
+  min-height:570px;
+  padding:100px 8%;
+  display:flex;
+  align-items:center;
+  background:
+    radial-gradient(ellipse at 80% 20%,#173e6b 0%,transparent 45%),
+    radial-gradient(ellipse at 10% 90%,#29265c 0%,transparent 40%);
 }
-section {
-  max-width: 950px;
-  margin: 25px auto;
-  padding: 28px;
-  background: white;
-  border-radius: 10px;
+
+.hero-content { max-width:850px; }
+
+.tag {
+  display:inline-block;
+  border:1px solid #2873a7;
+  color:var(--blue);
+  padding:8px 16px;
+  border-radius:30px;
+  font-size:12px;
+  margin-bottom:25px;
+  background:#10263d;
 }
-h2 {color: #1765a5;}
-.skills span {
-  display: inline-block;
-  background: #e5effa;
-  padding: 10px;
-  margin: 5px;
-  border-radius: 5px;
+
+.hero h1 { font-size:clamp(38px,6vw,65px); line-height:1.15; font-weight:800; }
+.hero h1 span { color:var(--blue); }
+.hero h2 { font-size:23px; margin:18px 0; color:#c5d5ec; }
+.hero p { color:var(--muted); max-width:650px; margin-bottom:30px; }
+
+.buttons { display:flex; gap:15px; flex-wrap:wrap; }
+
+.btn {
+  padding:13px 24px;
+  border-radius:8px;
+  font-weight:700;
+  font-size:13px;
+  display:inline-block;
+  transition:.3s;
 }
+
+.primary { background:var(--blue); color:#071426; }
+.secondary { border:1px solid #536783; color:white; }
+.btn:hover { transform:translateY(-4px); }
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  padding:35px 8%;
+}
+
+.stat {
+  background:var(--card);
+  border:1px solid #263852;
+  border-radius:12px;
+  text-align:center;
+  padding:25px;
+}
+
+.stat h2 { color:var(--blue); font-size:34px; }
+.stat p { color:var(--muted); font-size:13px; }
+
+section { padding:75px 8%; scroll-margin-top:75px; }
+.section-heading { text-align:center; margin-bottom:45px; }
+.section-heading h2 { font-size:34px; }
+.section-heading p { color:var(--muted); margin-top:10px; }
+
+.highlight { color:var(--blue); }
+
+.about-box {
+  max-width:950px;
+  margin:auto;
+  background:var(--card);
+  border:1px solid #293b57;
+  padding:35px;
+  border-radius:15px;
+}
+
+.about-box p { color:var(--muted); margin-bottom:15px; }
+
+.skills-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:18px;
+}
+
+.skill {
+  background:var(--card);
+  border:1px solid #293b57;
+  padding:23px;
+  border-radius:12px;
+  transition:.3s;
+}
+
+.skill:hover {
+  transform:translateY(-6px);
+  border-color:var(--blue);
+}
+
+.skill .icon { font-size:27px; margin-bottom:10px; }
+.skill h3 { font-size:16px; margin-bottom:6px; }
+.skill p { color:var(--muted); font-size:12px; }
+
+.projects {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:22px;
+}
+
 .project {
-  padding: 15px;
-  border-left: 4px solid #1765a5;
-  margin: 15px 0;
-  background: #f5f8fc;
+  background:var(--card);
+  border:1px solid #293b57;
+  padding:28px;
+  border-radius:14px;
+  transition:.3s;
 }
+
+.project:hover { transform:translateY(-7px); border-color:var(--blue); }
+.project .icon { font-size:32px; margin-bottom:15px; }
+.project h3 { margin-bottom:12px; }
+.project p { color:var(--muted); font-size:13px; margin-bottom:18px; }
+.project a { color:var(--blue); font-size:13px; font-weight:700; }
+
+.experience-box {
+  max-width:900px;
+  margin:auto;
+  padding:30px;
+  border-left:3px solid var(--blue);
+  background:var(--card);
+  border-radius:10px;
+}
+
+.experience-box h3 { color:var(--blue); }
+.experience-box p { color:var(--muted); }
+
+.contact-box {
+  text-align:center;
+  background:linear-gradient(130deg,#142b49,#25245a);
+  border:1px solid #334d70;
+  border-radius:18px;
+  padding:45px 20px;
+  max-width:900px;
+  margin:auto;
+}
+
+.contact-box p { color:var(--muted); margin:15px 0 25px; }
+
 footer {
-  background: #142b49;
-  color: white;
-  text-align: center;
-  padding: 25px;
+  text-align:center;
+  padding:25px;
+  border-top:1px solid #263852;
+  color:var(--muted);
+  font-size:12px;
+}
+
+@media(max-width:650px) {
+  nav { padding:15px 5%; flex-direction:column; gap:12px; }
+  .nav-links { justify-content:center; gap:13px; }
+  .hero { padding:75px 6%; }
+  .stats { grid-template-columns:1fr; padding:25px 6%; }
+  section { padding:55px 6%; }
+  .section-heading h2 { font-size:27px; }
 }
 </style>
 </head>
+
 <body>
 
-<header>
-<h1>Monika Hiren PAtel</h1>
-<h2 style="color:white">Senior QA Engineer | QA Lead</h2>
-<p>10 Years of Experience in Software Quality Assurance</p>
-<p>Manual Testing | API Testing | Playwright | AI in Testing</p>
-</header>
-
 <nav>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
+  <div class="logo">MONIKA.PATEL</div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
 </nav>
 
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">✦ OPEN TO NEW OPPORTUNITIES</div>
+    <h1>Hi, I'm <span>Monika Patel</span></h1>
+    <h2>Senior QA Engineer | QA Lead</h2>
+    <p>
+      Quality-focused QA professional with 10 years of experience
+      in Software Testing, Manual Testing, API Testing and Automation.
+      Passionate about delivering reliable software through
+      smart testing strategies, Playwright automation and AI-powered testing.
+    </p>
+    <div class="buttons">
+      <a href="#projects" class="btn primary">Explore My Work →</a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat">
+    <h2>10+</h2>
+    <p>Years of QA Experience</p>
+  </div>
+  <div class="stat">
+    <h2>4+</h2>
+    <p>Testing Specializations</p>
+  </div>
+  <div class="stat">
+    <h2>QA</h2>
+    <p>Quality & Continuous Improvement</p>
+  </div>
+</div>
+
 <section id="about">
-<h2>About Me</h2>
-<p>
-I am an experienced QA professional with 10 years of experience
-in software testing, quality assurance and end-to-end testing.
-I have experience in Manual Testing, API Testing, Regression
-Testing, Mobile Testing and Automation Testing.
-I am currently strengthening my Playwright automation
-and AI-powered testing skills.
-</p>
+  <div class="section-heading">
+    <h2>About <span class="highlight">Me</span></h2>
+    <p>My professional journey in software quality assurance</p>
+  </div>
+  <div class="about-box">
+    <p>
+      I am a QA professional with 10 years of experience in
+      software quality assurance, testing methodologies and
+      end-to-end product validation.
+    </p>
+    <p>
+      My expertise includes Manual Testing, Functional Testing,
+      Regression Testing, API Testing, Mobile Testing and
+      Automation Testing.
+    </p>
+    <p>
+      I have working knowledge of Playwright with JavaScript,
+      Page Object Model, SQL, Postman, JIRA, BrowserStack,
+      JMeter and GitLab CI/CD.
+    </p>
+    <p>
+      I am continuously upgrading my technical skills in
+      AI-powered testing and modern automation practices.
+    </p>
+    <p><strong>Education:</strong> Master of Computer Applications (MCA)</p>
+  </div>
 </section>
 
 <section id="skills">
-<h2>Technical Skills</h2>
-<div class="skills">
-<span>Manual Testing</span>
-<span>API Testing</span>
-<span>Playwright</span>
-<span>JavaScript</span>
-<span>SQL</span>
-<span>JIRA</span>
-<span>Postman</span>
-<span>JMeter</span>
-<span>BrowserStack</span>
-<span>GitLab CI/CD</span>
-<span>Mobile Testing</span>
-<span>AI in Testing</span>
-</div>
+  <div class="section-heading">
+    <h2>Technical <span class="highlight">Expertise</span></h2>
+    <p>Tools and technologies I work with</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill"><div class="icon">🔍</div><h3>Manual Testing</h3><p>Functional, Regression, Smoke, Sanity, UAT</p></div>
+    <div class="skill"><div class="icon">🔗</div><h3>API Testing</h3><p>REST API, Postman, JSON, Response Validation</p></div>
+    <div class="skill"><div class="icon">🤖</div><h3>Automation</h3><p>Playwright, JavaScript, POM</p></div>
+    <div class="skill"><div class="icon">🗄️</div><h3>Database Testing</h3><p>SQL Queries, Data Validation</p></div>
+    <div class="skill"><div class="icon">📱</div><h3>Mobile Testing</h3><p>Mobile App and Cross-device Testing</p></div>
+    <div class="skill"><div class="icon">⚡</div><h3>Performance Testing</h3><p>JMeter, Load Testing</p></div>
+    <div class="skill"><div class="icon">🐞</div><h3>Defect Management</h3><p>JIRA, Bug Lifecycle, Reporting</p></div>
+    <div class="skill"><div class="icon">🚀</div><h3>CI/CD</h3><p>Git, GitLab CI/CD, Test Execution</p></div>
+    <div class="skill"><div class="icon">🧠</div><h3>AI in Testing</h3><p>AI-assisted test design and test analysis</p></div>
+  </div>
 </section>
 
 <section id="projects">
-<h2>QA Projects</h2>
+  <div class="section-heading">
+    <h2>Featured <span class="highlight">Projects</span></h2>
+    <p>Practical QA demonstrations and testing work</p>
+  </div>
 
-<div class="project">
-<h3>1. E-commerce Manual Testing</h3>
-<p>Test scenarios, test cases, functional testing,
-regression testing and defect reporting.</p>
-<a href="projects/manual-testing.md">View Project</a>
-</div>
+  <div class="projects">
+    <div class="project">
+      <div class="icon">🛒</div>
+      <h3>E-commerce Manual Testing</h3>
+      <p>Test planning, test scenarios, functional testing,
+      regression testing, test cases and defect reporting.</p>
+      <a href="projects/manual-testing.md">VIEW PROJECT →</a>
+    </div>
 
-<div class="project">
-<h3>2. API Testing with Postman</h3>
-<p>REST API testing, CRUD operations, response validation
-and negative testing.</p>
-<a href="projects/api-testing.md">View Project</a>
-</div>
+    <div class="project">
+      <div class="icon">🔌</div>
+      <h3>API Testing with Postman</h3>
+      <p>REST API validation, CRUD operations, positive and
+      negative testing, status codes and JSON validation.</p>
+      <a href="projects/api-testing.md">VIEW PROJECT →</a>
+    </div>
 
-<div class="project">
-<h3>3. Playwright Automation</h3>
-<p>JavaScript, Page Object Model, automated test execution
-and HTML reporting.</p>
-<a href="projects/playwright-automation.md">View Project</a>
-</div>
+    <div class="project">
+      <div class="icon">⚙️</div>
+      <h3>Playwright Automation</h3>
+      <p>JavaScript automation, Page Object Model,
+      test execution, assertions and HTML reports.</p>
+      <a href="projects/playwright-automation.md">VIEW PROJECT →</a>
+    </div>
+
+    <div class="project">
+      <div class="icon">🧠</div>
+      <h3>AI-Powered Testing</h3>
+      <p>Demonstrations of AI-assisted test case generation,
+      scenario analysis and test design.</p>
+      <a href="https://github.com/patelmoni12-tech/qa-portfolio">VIEW ON GITHUB →</a>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="section-heading">
+    <h2>Professional <span class="highlight">Experience</span></h2>
+    <p>My career background</p>
+  </div>
+
+  <div class="experience-box">
+    <h3>QA Lead / Senior Software Tester</h3>
+    <p><strong>Logicwind Technologies</strong></p>
+    <p>December 2022 – December 2026</p>
+    <br>
+    <p>
+      Working across software quality assurance activities,
+      test planning, functional validation, API testing,
+      regression testing, automation and defect management.
+    </p>
+    <br>
+    <p>Focus: Product Quality | Test Execution | Defect Tracking | Automation</p>
+  </div>
 </section>
 
 <section id="contact">
-<h2>Contact</h2>
-<p>Email: patel.moni12@gmail.com</p>
-<p>LinkedIn: <a href="YOUR_LINKEDIN_URL">https://www.linkedin.com/in/monika-patel-5b3828190</a></p>
-<p>GitHub: <a href="YOUR_GITHUB_URL">https://github.com/patelmoni12-tech/qa-portfolio</a></p>
+  <div class="contact-box">
+    <h2>Let's Connect & Build <span class="highlight">Quality Software</span></h2>
+    <p>
+      Open to Senior QA Engineer, QA Lead,
+      QA Automation and SDET opportunities.
+    </p>
+    <div class="buttons" style="justify-content:center">
+      <a href="mailto:patel.moni12@gmail.com" class="btn primary">✉ Email Me</a>
+      <a href="https://www.linkedin.com/in/monika-patel-5b3828190"
+      target="_blank" class="btn secondary">LinkedIn Profile</a>
+      <a href="https://github.com/patelmoni12-tech"
+      target="_blank" class="btn secondary">GitHub Profile</a>
+    </div>
+  </div>
 </section>
 
 <footer>
-<p>QA Portfolio | Software Quality & Continuous Improvement</p>
+  © 2026 Monika Patel | Senior QA Engineer & QA Lead
+  <br>Designed with a passion for Software Quality.
 </footer>
 
 </body>
